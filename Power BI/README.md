@@ -1,15 +1,28 @@
-Power BI – Interactive Dashboard
+# Power BI – Retail Sales & Inventory Dashboard
 
-Activities performed:
 
-KPI creation
+### Tools & Technologies
+- Microsoft Power BI
+- Power Query
+- DAX
 
-Sales performance analysis
+### Key Activities
+- Imported and prepared the dataset for dashboard development.
+- Created KPI cards to monitor important business metrics.
+- Developed visualizations to analyze overall sales and revenue performance.
+- Analyzed monthly revenue trends.
+- Evaluated top-performing products based on revenue.
+- Created inventory-related visualizations to monitor stock levels.
+- Implemented interactive slicers for dynamic data exploration.
+- Applied appropriate formatting, labels, and sorting to improve dashboard readability.
 
-Revenue trend analysis
+### Dashboard Features
+- Key Performance Indicators (KPIs)
+- Monthly Revenue Analysis
+- Top Products Analysis
+- Sales and Quantity Analysis
+- Inventory Analysis
+- Interactive Filters and Slicers
 
-Product performance visualization
-
-Inventory analysis
-
-Interactive slicers and filters
+### Outcome
+Developed an interactive dashboard that transforms retail sales and inventory data into meaningful visual insights for business monitoring and decision-making.
