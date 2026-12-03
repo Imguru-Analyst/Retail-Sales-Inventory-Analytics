@@ -1,5 +1,6 @@
 # MySQL – Database Management & Business Analysis
 
+This section focuses on querying and analyzing retail sales and inventory data using MySQL to extract meaningful business insights.
 
 ### Tools & Technologies
 - MySQL
