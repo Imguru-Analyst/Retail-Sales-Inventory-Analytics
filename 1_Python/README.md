@@ -1,5 +1,6 @@
 # Python – Data Cleaning, Preprocessing & Exploratory Data Analysis
 
+This section focuses on preparing, processing, and analyzing the retail sales and inventory dataset using Python.
 
 ### Tools & Libraries
 - Python
