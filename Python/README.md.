@@ -1,6 +1,6 @@
 Python – Data Cleaning, Preprocessing & Exploratory Data Analysis
 
-## Tools & Libraries
+ Tools & Libraries
 - Python
 - Pandas
 - NumPy
@@ -8,7 +8,7 @@ Python – Data Cleaning, Preprocessing & Exploratory Data Analysis
 - Seaborn
 - Jupyter Notebook
 
-## Key Activities
+ Key Activities
 - Performed data inspection to understand dataset structure, columns, and data types.
 - Cleaned and preprocessed the dataset to improve data quality.
 - Identified and handled missing and inconsistent values.
@@ -18,6 +18,6 @@ Python – Data Cleaning, Preprocessing & Exploratory Data Analysis
 - Evaluated inventory-related metrics and sales distribution.
 - Created visualizations to communicate analytical findings.
 
-## Outcome
+ Outcome
 Prepared a structured and analysis-ready dataset for further querying in MySQL and dashboard development in Power BI.
 
